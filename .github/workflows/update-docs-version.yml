@@ -23,6 +23,6 @@ jobs:
                     git add mkdocs.yml
                     git commit -m "Update documentation version to ${GITHUB_REF##*/}" -m "skip-checks: true" || echo "not changed"
             -   name: Push changes
-                uses: ad-m/github-push-action@40bf560936a8022e68a3c00e7d2abefaf01305a6 # v0.6.0
+                uses: ad-m/github-push-action@881a6320fdb16eb5318c5054f31c218aec2b324c # v1.3.0
                 with:
                     github_token: ${{ secrets.GITHUB_TOKEN }}
